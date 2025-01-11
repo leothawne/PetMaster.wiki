@@ -15,4 +15,4 @@
 
 ### Permissions
 
-A complete list of permissions with their description can be found [here](https://github.com/PyvesB/PetMaster/blob/master/src/main/resources/plugin.yml).
+A complete list of permissions with their description can be found [here](https://github.com/leothawne/PetMaster/blob/master/src/main/resources/plugin.yml).
