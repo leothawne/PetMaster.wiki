@@ -4,7 +4,7 @@ Ensure you have a working version of the [JDK](http://www.oracle.com/technetwork
 
 The following steps are for the [Eclipse](https://eclipse.org/) development environment, but will be similar on other IDEs.
 
-* Fork the repository by clicking on the *Fork* icon on the top right of the page. You can also simply clone or download it by going to the [main page](https://github.com/PyvesB/PetMaster).
+* Fork the repository by clicking on the *Fork* icon on the top right of the page. You can also simply clone or download it by going to the [main page](https://github.com/leothawne/PetMaster).
 * In Eclipse, go to *File* -> *Import...* -> *Maven* -> *Existing Maven Projects*.
 * In the *Root Directory* field, select the location where you downloaded the Pet Master repository.
 * Tick the `pom.xml` box that appears in the *Projects* field and click *Finish*.
